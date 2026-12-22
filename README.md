@@ -1,8 +1,8 @@
 # AgentRef
 
-[Alpha.4 release](https://github.com/jiezeng2004-design/agentref/releases/tag/v0.1.0-alpha.4)
-· [Previous alpha.3](https://github.com/jiezeng2004-design/agentref/releases/tag/v0.1.0-alpha.3)
-· [Original demo](https://github.com/jiezeng2004-design/agentref/releases/tag/v0.1.0-alpha.1)
+[Alpha.4 release](https://github.com/yistar04/agentref/releases/tag/v0.1.0-alpha.4)
+· [Previous alpha.3](https://github.com/yistar04/agentref/releases/tag/v0.1.0-alpha.3)
+· [Original demo](https://github.com/yistar04/agentref/releases/tag/v0.1.0-alpha.1)
 
 Download `AgentRef-Showcase.zip` from the original alpha.1 release, extract it and open `index.html`
 for an offline presentation. `AgentRef-Demo.mp4` is also available separately.
@@ -215,5 +215,5 @@ MIT licensed. No cloud sync, orchestration, vector database or long-term memory.
 ## Contributing
 
 欢迎大家体验 AgentRef！遇到问题或有新想法，欢迎提
-[Issue](https://github.com/jiezeng2004-design/agentref/issues) 或
-[PR](https://github.com/jiezeng2004-design/agentref/pulls)，一起把跨 Agent 会话接续做得更好。
+[Issue](https://github.com/yistar04/agentref/issues) 或
+[PR](https://github.com/yistar04/agentref/pulls)，一起把跨 Agent 会话接续做得更好。

@@ -9,7 +9,7 @@
 当前发布候选为 Python `0.1.0a4` / DSH 私有包 `0.1.0-alpha.4`。提交范围包括下方
 优化和真实测试发现的 DSH v3 修复，以及对应测试、文档和版本记录；真实专用会话、
 日志与截图不进入源码或包。发布前要求该最终提交的七项 CI 和隔离 wheel 检查通过。
-最终发布事实以 [alpha.4 Release](https://github.com/jiezeng2004-design/agentref/releases/tag/v0.1.0-alpha.4)
+最终发布事实以 [alpha.4 Release](https://github.com/yistar04/agentref/releases/tag/v0.1.0-alpha.4)
 中的固定提交、CI 和附件摘要为准，流程见 [发布记录](RELEASE_READINESS.md)。
 
 本地发布门槛复跑（Python 3.14.6 / Node 24.18.1）：
@@ -120,7 +120,7 @@ Python 在受限沙箱中因临时目录权限产生 WinError 5；普通权限�
 
 用户已确认全部待发布改动纳入 alpha.3，并明确授权提交、推送、候选 CI 通过后
 创建标签和 GitHub prerelease。下节是授权前的本地验收快照，保留当时未提交状态；
-发布结果以 [alpha.3 Release](https://github.com/jiezeng2004-design/agentref/releases/tag/v0.1.0-alpha.3)
+发布结果以 [alpha.3 Release](https://github.com/yistar04/agentref/releases/tag/v0.1.0-alpha.3)
 中的固定提交、CI 和附件摘要为准。真实宿主/模型验收仍是开放缺口，不因发布而关闭。
 生成输出与个人数据不进入源码；不发布 PyPI/npm，也不重载已安装宿主。
 
@@ -549,8 +549,8 @@ DSH 本轮可回读浏览器证据：
 | DSH 安装入口 | 默认预览无副作用；只有 `--apply` 才执行安装逻辑 | 未执行真实安装；尚无事务回退 |
 | Codex 新增文件事件 | 09-17：合成回归及先前自有真实来源副本重读通过；警告 1 → 0，提取到 1 项精确哈希文件操作，副本哈希未变 | 仅已确认 add 格式；不是整库格式兼容性或模型续做验收 |
 
-远端证据：[固定运行记录](https://github.com/jiezeng2004-design/agentref/actions/runs/34964321255)、
-[alpha.2 Release](https://github.com/jiezeng2004-design/agentref/releases/tag/v0.1.0-alpha.2)。
+远端证据：[固定运行记录](https://github.com/yistar04/agentref/actions/runs/34964321255)、
+[alpha.2 Release](https://github.com/yistar04/agentref/releases/tag/v0.1.0-alpha.2)。
 这些是查询日状态，不是持续监控。
 
 本轮忽略目录中的浏览器证据：`output/native-mentions/dsh-browser-jUn54X/`，
