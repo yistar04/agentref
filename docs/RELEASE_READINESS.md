@@ -16,7 +16,7 @@ Python 版本为 `0.1.0a4`，DSH 私有集成为 `0.1.0-alpha.4`。沿用 GitHub
 门槛为本地回归和隔离 wheel 检查通过、最终提交的七个 CI 作业全部成功，再从该
 提交导出 source ZIP、构建并隔离验证 wheel，生成 `SHA256SUMS.txt`。先上传 draft，
 核对远端附件大小与摘要，再公开 prerelease。最终事实入口为
-[alpha.4 Release](https://github.com/jiezeng2004-design/agentref/releases/tag/v0.1.0-alpha.4)
+[alpha.4 Release](https://github.com/yistar04/agentref/releases/tag/v0.1.0-alpha.4)
 中的固定提交、CI 与附件；本节记录发布流程，不提前宣称远端发布完成。
 
 回退程序时使用 alpha.3 的独立安装和独立 `--data-dir`，保留当前配置、缓存和源会话。
@@ -30,7 +30,7 @@ DSH 保持 private，不发布 PyPI/npm。历史 alpha.1 展示附件不替换�
 发布门槛：最终提交的七个 CI 作业全部成功，再从该提交导出 source ZIP、构建并
 隔离验证 Python wheel，生成 SHA256SUMS；先上传为 draft 并核对远端摘要，最后公开为
 prerelease。发布后的事实入口为
-[alpha.3 Release](https://github.com/jiezeng2004-design/agentref/releases/tag/v0.1.0-alpha.3)
+[alpha.3 Release](https://github.com/yistar04/agentref/releases/tag/v0.1.0-alpha.3)
 及其发布说明中的固定提交和 CI 链接；本段记录授权流程，不预先宣称远端已成功。
 
 本地自动化已通过，真实宿主 UI 和模型续做仍未复验；作为明确披露限制的实验性
@@ -49,7 +49,7 @@ prerelease。发布后的事实入口为
 集成回归、合成规模检查及源码树外 wheel 验收见[当前验收表](CURRENT_ACCEPTANCE.md)。
 
 远端 `main` 仍为 `1018072c89ce7e44bb4cc42ed1fe09cd7d5b9c9c`，该提交的
-[GitHub Actions](https://github.com/jiezeng2004-design/agentref/actions/runs/34964169955)
+[GitHub Actions](https://github.com/yistar04/agentref/actions/runs/34964169955)
 成功，但没有覆盖本地候选或新增的 Antigravity CI 检查。当前尚未提交、推送、
 打标签或发布；真实宿主 UI、模型续做和候选版本的远端 CI 仍待验收。
 
@@ -77,8 +77,8 @@ Python 版本为 `0.1.0a2`，DSH 私有包版本为 `0.1.0-alpha.2`。
 读取个人会话。历史 OpenCode/Chromium 观察见各自的日期记录，不等同于本轮复验。
 最终远端事实以该标签的 GitHub Release 和最终提交的 Actions 为准。
 
-- [v0.1.0-alpha.2 Release](https://github.com/jiezeng2004-design/agentref/releases/tag/v0.1.0-alpha.2)
-- [跨平台 Actions](https://github.com/jiezeng2004-design/agentref/actions/workflows/test.yml)
+- [v0.1.0-alpha.2 Release](https://github.com/yistar04/agentref/releases/tag/v0.1.0-alpha.2)
+- [跨平台 Actions](https://github.com/yistar04/agentref/actions/workflows/test.yml)
 
 回退使用 alpha.1 标签/附件另行安装，不重写标签、不恢复旧配置或会话索引。
 原有用户改动纳入本次发布快照；生成输出和个人运行数据不进入源码提交。
@@ -112,7 +112,7 @@ DSH 源码与 `lib/` 构建产物同步更新，CI 增加所有来源的规模�
 
 ## 历史记录：首次公开发布补充
 
-仓库已创建：https://github.com/jiezeng2004-design/agentref 。首次 CI 发现 macOS
+仓库已创建：https://github.com/yistar04/agentref 。首次 CI 发现 macOS
 系统临时目录别名被错误拒绝，以及规模测试路径字符串未规范化。修复后本地运行
 132 项测试成功，其中 1 项因 Windows 无目录符号链接权限跳过；该回归由远端
 Linux/macOS 矩阵覆盖。修复保留对源目录内部链接和越界路径的拒绝。
